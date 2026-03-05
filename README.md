@@ -1,1 +1,2 @@
 # Empresas-ferroviarias
+Las empresas navieras fueron pues abandonando los itinerarios que incluían puntos de contacto frecuentes con el ferrocarril. No fue extraña a esta actitud la inoperancia del Estado, tanto en lo que se refiere al apoyo y defensa del cabotaje desde el punto de vista financiero y legal, cuanto en lo que se refiere a las comodidades, o incomodidades, ofrecidas en los puertos La forma de evitarlo, fue pues modificar los itinerarios de manera de establecer un puente entre Buenos Aires y el primer puerto no vinculado al ferrocarril, que fue Madryn.
